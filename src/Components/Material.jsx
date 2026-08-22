@@ -1,5 +1,5 @@
 import { Color } from "three"
-import { useTexture } from "@react-three/drei"
+import { useTexture, MeshTransmissionMaterial } from "@react-three/drei"
 
 export default function Material({ type = "white", option = 1}) {
     switch (type) {
@@ -12,6 +12,14 @@ export default function Material({ type = "white", option = 1}) {
                 metalness={0}
                 ior={1.45}            
                 envMapIntensity={1.2}
+            />
+        case "coolglass":
+            return <MeshTransmissionMaterial
+                thickness={0.1}
+                roughness={0.5}
+                transmission={1}
+                ior={1.5}
+                chromaticAberration={0.02}
             />
         case "transparent":
             return <meshStandardMaterial transparent opacity={0}/>

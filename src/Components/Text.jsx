@@ -1,13 +1,12 @@
-import { Text3D, Center, Float } from "@react-three/drei"
-import Material from "./Material.jsx"
+import { Text3D, Center, Float, useTexture } from "@react-three/drei"
 
-export default function TextObject({ position = [ 0, 0, 0 ], children, size = 1 }) {
+export default function TextObject({ position = [ 0, 0, 0 ], children, size = 1, height = 0.2 }) {
     return <Float position={ position }>
         <Center>
             <Text3D
                 font="/fonts/Montserrat_Medium.json"
                 size={size}
-                height={0.2}
+                height={height}
                 curveSegments={12}
                 bevelEnabled
                 bevelThickness={0.03}
@@ -15,7 +14,7 @@ export default function TextObject({ position = [ 0, 0, 0 ], children, size = 1 
                 bevelSegments={5}
                 >
                 { children }
-                <Material type="matcap" option={ 8 } />
+                <meshMatcapMaterial matcap={useTexture("/matcaps/8.png")} />
             </Text3D>
         </Center>
     </Float>

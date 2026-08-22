@@ -3,7 +3,7 @@ import { RigidBody } from "@react-three/rapier"
 import { useRef } from "react"
 import * as THREE from "three"
 
-export default function Draggable({ position = [ 0, 0, 0 ], rotation = [ 0, 0, 0 ], collider = "cuboid", children }) {
+export default function Draggable({ position = [ 0, 0, 0 ], rotation = [ 0, 0, 0 ], collider = "cuboid", children}) {
     const body = useRef()
     const eulerRotation = new THREE.Euler(...rotation)
 
@@ -28,6 +28,7 @@ export default function Draggable({ position = [ 0, 0, 0 ], rotation = [ 0, 0, 0
                 <meshStandardMaterial transparent opacity={0}/>
             </mesh>
         </PivotControls>
+        
         
         <RigidBody ref={ body } type="kinematicPosition" colliders={ collider }>
             <mesh position={ position } rotation={ eulerRotation }>

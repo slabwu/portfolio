@@ -15,7 +15,7 @@ export default function App() {
     
         <ScrollControls pages={3} damping={0.2}>
             <Scroll>
-                <Physics debug>
+                <Physics> // removed debug prop
                     <PhysicsObject />
                 </Physics>
             </Scroll>
