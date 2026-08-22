@@ -1,6 +1,7 @@
 import { Color } from "three"
+import { useTexture } from "@react-three/drei"
 
-export default function Material({ type = "white" }) {
+export default function Material({ type = "white", option = 1}) {
     switch (type) {
         case "glass":
             return <meshPhysicalMaterial
@@ -14,6 +15,9 @@ export default function Material({ type = "white" }) {
             />
         case "transparent":
             return <meshStandardMaterial transparent opacity={0}/>
+        case "matcap":
+            const matcapTexture = useTexture(`/matcaps/${option}.png`)
+            return <meshMatcapMaterial matcap={matcapTexture} />
         default:
             let color
             try {

@@ -1,10 +1,12 @@
 import { InstancedRigidBodies } from "@react-three/rapier"
-import { useMemo } from "react"
+import { useMemo, useRef, useEffect } from "react"
+import * as THREE from "three"
 import Material from "./Material.jsx"
 
 export default function Marbles() {
     const count = 500
     const random = () => Math.random() - 0.5
+    const meshRef = useRef()
     
     const instances = useMemo(() => {
         const instances = []
@@ -24,11 +26,21 @@ export default function Marbles() {
         return instances
     }, [])
 
+    useEffect(() => {
+        if (!meshRef.current) return
+        const color = new THREE.Color()
+        for (let i = 0; i < count; i++) {
+            color.setHSL(Math.random(), 0.8, 0.6)
+            meshRef.current.setColorAt(i, color)
+        }
+        meshRef.current.instanceColor.needsUpdate = true
+    }, [])
+
     return <InstancedRigidBodies instances={ instances } colliders="ball">
-        <instancedMesh args={ [ undefined, undefined, count] } frustumCulled={false}>
+        <instancedMesh ref={meshRef} args={ [ undefined, undefined, count] } frustumCulled={false}>
             <sphereGeometry args={ [ 0.4, 16, 16 ] } />
-            {/* <Material type="glass" /> */}
-            <Material type="turquoise" />
+            <Material type="glass" />
+            {/* <Material type="matcap" option={ 3 } /> */}
         </instancedMesh>
     </InstancedRigidBodies>
 }

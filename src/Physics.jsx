@@ -8,7 +8,7 @@ import Text from "./Components/Text.jsx"
 
 export default function PhysicsObject() {
     return <>
-            <Text position={ [ -1.2, 2, 2 ] }>Testing!</Text>
+            <Text position={ [ -4, 1.2, 2 ] } size={ 0.7 }>Theodore Ong</Text>
 
             <Object collider="ball" hollowSize={ 2 }>
                 <sphereGeometry />
