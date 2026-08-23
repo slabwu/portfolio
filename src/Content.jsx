@@ -11,12 +11,12 @@ export default function Content() {
             </div>
             <h3></h3>
             <div className="projects">
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
-                <Project image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
+                <Project title="The Lounge" image="/projects/members-only.png" description="A members only forum built with React & Node.js." link="https://members-only-production-08e3.up.railway.app/posts" />
             </div>
         </content>
     </>

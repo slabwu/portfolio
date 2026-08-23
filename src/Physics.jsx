@@ -11,9 +11,9 @@ export default function PhysicsObject() {
     return <>
             <Text position={ [ 0, 1.3, 5 ] } size={ 0.5 }>Theodore Ong</Text>
             <Text position={ [ 0, 0.5, 5 ] } size={ 0.2 } height={ 0.1 }>Welcome to my site :D</Text>
-            <Text position={ [ -2, -6, 5 ] } size={ 0.2 } height={ 0.05 }>{"I'm a UX & service designer\ninterested in the intersection between\ntechnology, people, & experiences."}</Text>
-            <Text position={ [ 1.5, -8, 5 ] } size={ 0.2 } height={ 0.05 }>{"I also enjoy exploring different domains,\nfrom programming (mainly in React & Three.js)\n& data visualisation to music & drawing."}</Text>
-            <Text position={ [ 0, -16, 5 ] } size={ 0.3 } height={ 0.1 }>Fun stuff!</Text>
+            <Text position={ [ -2, -5.6, 5 ] } size={ 0.2 } height={ 0.05 }>{"I'm a UX & service designer\ninterested in the intersection between\ntechnology, people, & experiences."}</Text>
+            <Text position={ [ 1.5, -8, 4 ] } size={ 0.2 } height={ 0.05 }>{"I also enjoy exploring different domains,\nfrom programming (mainly in React & Three.js)\n& data visualisation to music & drawing."}</Text>
+            <Text position={ [ 0, -16, 2 ] } size={ 0.5 } height={ 0.2 }>Fun stuff!</Text>
 
             <ScrollIndicator position={[0, -1.3, 5]} />
 
