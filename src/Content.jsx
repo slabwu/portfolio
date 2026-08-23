@@ -6,8 +6,8 @@ export default function Content() {
             <div className="links">
                 <a href="/portfolio.pdf" target="_blank">Portfolio</a>
                 <a href="/resume.pdf" target="_blank">Resume</a>
-                <a href="https://github.com/slabwu" target="_blank">Github</a>
-                <a href="https://linkedin.com/in/theodoreong" target="_blank">LinkedIn</a>
+                <a href="https://www.github.com/slabwu" target="_blank">Github</a>
+                <a href="https://www.linkedin.com/in/theodoreongsy/" target="_blank">LinkedIn</a>
             </div>
             <h3></h3>
             <div className="projects">
