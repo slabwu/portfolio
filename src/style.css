@@ -29,13 +29,14 @@ p {
 
 .links {
   display: flex;
-  gap: 40px;
+  gap: 100px;
+  margin: 300px 0 50px;
 }
 
 .links a {
   background-color: turquoise;
   color: black;
-  padding: 20px 30px;
+  padding: 25px 40px;
   border-radius: 10px;
   text-decoration: none;
   transition: all ease 0.3s;
@@ -74,4 +75,41 @@ p {
   color: white;
   font-size: 2rem;
   font-family: sans-serif;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+}
+
+.project {
+  background-color: #2d2d2d;
+  padding: 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: auto;
+  width: 300px;
+}
+
+.project h4 {
+  color: white;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.project img {
+  border-radius: 10px;
+}
+
+.project p {
+  color: white;
+  font-size: 16px;
+  margin: 0;
 }
