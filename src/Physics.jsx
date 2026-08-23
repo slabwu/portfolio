@@ -9,10 +9,10 @@ import ScrollIndicator from "./Components/ScrollIndicator.jsx"
 
 export default function PhysicsObject() {
     return <>
-            <Text position={ [ 0, 1.5, 5 ] } size={ 0.5 }>Theodore Ong</Text>
-            <Text position={ [ 0, 0.9, 5 ] } size={ 0.2 } height={ 0.1 }>Welcome to my site :D</Text>
+            <Text position={ [ 0, 1.3, 5 ] } size={ 0.5 }>Theodore Ong</Text>
+            <Text position={ [ 0, 0.5, 5 ] } size={ 0.2 } height={ 0.1 }>Welcome to my site :D</Text>
             
-            <ScrollIndicator position={[0, -2.5, 3]} />
+            <ScrollIndicator position={[0, -1.3, 5]} />
 
             <Object collider="trimesh" hollowSize={ 2 }>
                 <sphereGeometry args={ [ 4.1, 32, 32 ]} />

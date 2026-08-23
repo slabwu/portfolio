@@ -6,7 +6,7 @@ import PhysicsObject from "./Physics.jsx"
 
 export default function App() {
     return <>
-        <Perf position="top-left" />
+        {/* <Perf position="top-left" /> */}
 
         <Environment preset="city" />
 
