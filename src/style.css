@@ -10,7 +10,7 @@ html, body, #root {
   background-color: #1d2021;
   color: white;
   font-family: 'Montserrat', Arial, Helvetica, sans-serif;
-  cursor: url("/sphere.png") 16 16, auto;
+  cursor: url("/sphere.png"), auto;
 }
 
 content {

@@ -6,7 +6,7 @@ import Material from "./Material.jsx"
 const RADIUS = 4
 
 export default function Marbles() {
-    const count = 300
+    const count = 200
     const random = () => Math.random() - 0.5
     const meshRef = useRef()
     
@@ -44,7 +44,7 @@ export default function Marbles() {
 
     return <InstancedRigidBodies instances={ instances } colliders="ball">
         <instancedMesh ref={meshRef} args={ [ undefined, undefined, count] } frustumCulled={false}>
-            <sphereGeometry args={ [ 0.4, 16, 16 ] } />
+            <sphereGeometry args={ [ 0.5, 16, 16 ] } />
             <Material type="glass" />
             {/* <Material type="matcap" option={ 3 } /> */}
         </instancedMesh>

@@ -19,7 +19,7 @@ export default function PhysicsObject() {
 
             <Object collider="trimesh" hollowSize={ 2 }>
                 <sphereGeometry args={ [ 4.1, 32, 32 ]} />
-                <Material type="coolglass" />
+                <Material type="transparent" />
             </Object>
 
             {/* <Object position={ [ 0, -1.25, 0 ] } rotation={ [ 0, 0, 0 ] }>
@@ -37,8 +37,8 @@ export default function PhysicsObject() {
                 <Material type="white" />
             </Draggable> */}
 
-            <Twister speedX={ 2 } speedY={ 3 } />
-            <Twister speedX={ 3 } speedY={ 2 } />
+            <Twister speedX={ 1 } speedY={ 2 } />
+            <Twister speedX={ 2 } speedY={ 1 } />
             {/* <Border /> */}
             <Marbles />
     </>

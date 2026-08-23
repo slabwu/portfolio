@@ -23,7 +23,7 @@ export default function Twister({ position = [0, 0, 0], speedX = 2, speedY = 3 }
     >
         <mesh castShadow scale={ [ 0.4, 0.4, 8 ] }>
             <boxGeometry />
-            <Material type="glass" />
+            <Material type="transparent" />
         </mesh>
     </RigidBody>
 }
